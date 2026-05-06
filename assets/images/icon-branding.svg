@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="32" cy="32" r="16" stroke="var(--color-secondary, #8b5cf6)"/>
+  <path d="M22 32h20M32 22v20"/>
+  <path d="M26 26h12v12h-12z" fill="var(--color-accent, #fbbf24)"/>
+</svg>
